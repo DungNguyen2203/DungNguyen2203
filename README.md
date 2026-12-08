@@ -117,8 +117,8 @@ I build applied AI projects in driving simulation, engineering problem solving, 
 <!-- MERGED_PRS:START -->
 ![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-2-1877F2?style=for-the-badge)
 
-1. [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — JetBot hardware driver
-2. [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — Model evaluation and leakage checks
+1. [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — Jetbot real driver
+2. [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — fix(audit): close masking leaks, B winner mislabel, conformal and E5/…
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
@@ -126,8 +126,8 @@ I build applied AI projects in driving simulation, engineering problem solving, 
 <!-- RECENT_PRS:START -->
 1. 🟢 Open · [microsoft/markitdown #3002](https://github.com/microsoft/markitdown/pull/3002) — Fix RSS item dates attaching to the previous item
 2. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
-3. ✅ Merged · [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — JetBot hardware driver
-4. ✅ Merged · [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — Model evaluation and leakage checks
+3. ✅ Merged · [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — Jetbot real driver
+4. ✅ Merged · [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — fix(audit): close masking leaks, B winner mislabel, conformal and E5/…
 5. 🟢 Open · [duytran2525/CARLA-Autonomous-Driving #4](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4) — Implement humanized driving features
 <!-- RECENT_PRS:END -->
 
@@ -143,7 +143,13 @@ I build applied AI projects in driving simulation, engineering problem solving, 
 </details>
 
 <!-- SNAKE:START -->
-[View my contribution calendar](https://github.com/DungNguyen2203#js-contribution-activity)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg">
+    <img src="./assets/github-snake.svg" alt="GitHub contribution snake animation">
+  </picture>
+</p>
 <!-- SNAKE:END -->
 
 <sub>Layout adapted from <a href="https://dev.to/parth_johri/create-an-attractive-github-profile-readme-noj">Parth Johri’s profile README template</a>.</sub>
