@@ -7,7 +7,7 @@
 </h2>
 
 <p align="center">
-  <img src="https://media4.giphy.com/media/11KzOet1ElBDz2/giphy.gif" alt="Animated introduction">
+  <img src="https://media1.tenor.com/m/BTdlQVXQRwUAAAAd/miku-typing-fast.gif" width="480" alt="Hatsune Miku typing at a computer">
 </p>
 
 ## 👨‍💻 About Me
