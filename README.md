@@ -1,16 +1,149 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I’m Nguyễn Trung Dũng</h1>
 
-<!--
-**DungNguyen2203/DungNguyen2203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">
+  <img src="https://komarev.com/ghpvc/?username=DungNguyen2203&amp;color=dc143c&amp;style=for-the-badge" height="22" alt="Profile views">
+  Autonomous Driving · Applied AI · Robotics
+  <a href="https://github.com/DungNguyen2203?tab=repositories"><img src="https://img.shields.io/badge/Repositories-543DE0?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="22" alt="Browse my repositories"></a>
+</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://media4.giphy.com/media/11KzOet1ElBDz2/giphy.gif" alt="Animated introduction">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I build applied AI projects in driving simulation, engineering problem solving, and robotics. My current projects are **CARLA Autonomous Driving**, **8D Problem Solving**, and **JetBot Project**.
+
+<details>
+<summary><h2>📄 Resume</h2></summary>
+
+<details>
+<summary><strong>🎓 Academics</strong></summary>
+
+![CS114 Machine Learning](https://img.shields.io/badge/CS114-Machine%20Learning-1877F2?style=for-the-badge)
+![CS532 JetBot Project](https://img.shields.io/badge/CS532-JetBot%20Project-543DE0?style=for-the-badge)
+
+- CS114 team project on estimating Vietnamese real estate asking prices.
+- CS532 team project on person-following robotics with NVIDIA JetBot.
+
+</details>
+
+<details>
+<summary><strong>🧪 Project Experience</strong></summary>
+
+- Contributed steering and lane-following changes to a CARLA driving simulator project. [CARLA #4](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4)
+- Contributed the hardware driver for a JetBot that follows a selected person. [JetBot #1](https://github.com/Linh5126/Jetbot-project/pull/1)
+
+</details>
+
+<details>
+<summary><strong>🛠️ Tech Stack</strong></summary>
+
+#### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+#### Machine Learning and Robotics
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
+#### Prototyping
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+</details>
+
+<details>
+<summary><strong>🚀 Projects</strong></summary>
+
+#### CARLA Autonomous Driving
+
+![CARLA](https://img.shields.io/badge/CARLA-1D4ED8?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+- Our team combined waypoint control with multi-agent trajectory prediction in the CARLA simulator.
+- I contributed changes to steering and lane-following behavior. [Repository](https://github.com/duytran2525/CARLA-Autonomous-Driving) · [My pull request](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4)
+
+#### 8D Problem Solving
+
+![8D Root Cause Analysis](https://img.shields.io/badge/8D-Root%20Cause%20Analysis-543DE0?style=for-the-badge)
+
+- An AI-assisted workflow for investigating issues, analyzing root causes, and tracking corrective actions with the 8D method.
+
+#### JetBot Project
+
+![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
+- The robot follows a selected person and stops when it cannot verify their identity.
+- I contributed the hardware driver. [Repository](https://github.com/Linh5126/Jetbot-project) · [My pull request](https://github.com/Linh5126/Jetbot-project/pull/1)
+
+#### More Applied AI Projects
+
+- Our CS114 team built a model that estimates real estate asking prices from listing text and property details. [Vietnam Real Estate Pricing](https://github.com/DungNguyen2203/CS114-Nhom-8)
+- A Streamlit demo for LLM-assisted issue classification with Pydantic validation. [Issue Triage Demo](https://github.com/DungNguyen2203/Demo-Issue-Triage)
+
+</details>
+</details>
+
+<details>
+<summary><h2>📊 Stats</h2></summary>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight" alt="GitHub contribution stats">
+  <br>
+  <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
+  <br>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DungNguyen2203&amp;layout=compact&amp;theme=tokyonight" alt="Languages in public GitHub repositories">
+  <br>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DungNguyen2203&amp;theme=tokyo-night" alt="Recent GitHub contribution graph">
+</p>
+
+</details>
+
+<details>
+<summary><h2>🌐 Socials</h2></summary>
+
+[![GitHub DungNguyen2203](https://img.shields.io/badge/GitHub-DungNguyen2203-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DungNguyen2203)
+
+</details>
+
+### ✅ Merged PRs
+
+<!-- MERGED_PRS:START -->
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-2-1877F2?style=for-the-badge)
+
+1. [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — JetBot hardware driver
+2. [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — Model evaluation and leakage checks
+<!-- MERGED_PRS:END -->
+
+### 🗓️ Recent Activity
+
+<!-- RECENT_PRS:START -->
+1. 🟢 Open · [microsoft/markitdown #3002](https://github.com/microsoft/markitdown/pull/3002) — Fix RSS item dates attaching to the previous item
+2. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
+3. ✅ Merged · [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — JetBot hardware driver
+4. ✅ Merged · [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — Model evaluation and leakage checks
+5. 🟢 Open · [duytran2525/CARLA-Autonomous-Driving #4](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4) — Implement humanized driving features
+<!-- RECENT_PRS:END -->
+
+## 🎲 Random Joke
+
+<details>
+<summary>Show a random joke</summary>
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=halloween" alt="Random developer joke">
+</p>
+
+</details>
+
+<!-- SNAKE:START -->
+[View my contribution calendar](https://github.com/DungNguyen2203#js-contribution-activity)
+<!-- SNAKE:END -->
+
+<sub>Layout adapted from <a href="https://dev.to/parth_johri/create-an-attractive-github-profile-readme-noj">Parth Johri’s profile README template</a>.</sub>
