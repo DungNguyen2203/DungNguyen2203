@@ -12,9 +12,9 @@
 
 ## 👨‍💻 About Me
 
-I build applied AI projects in driving simulation, engineering problem solving, and robotics. My current projects are **CARLA Autonomous Driving**, **8D Problem Solving**, and **JetBot Project**.
+I'm currently building in three areas: autonomous driving in the CARLA simulator, AI-assisted root cause analysis with the 8D method, and a JetBot robot that follows a selected person. I like problems where software has to turn what it knows into an action someone can check, such as how a car steers, when a robot should stop, or which fix a team should track. My public contributions include steering and lane-following changes for CARLA and the hardware driver for the JetBot.
 
-<details>
+<details open>
 <summary><h2>📄 Resume</h2></summary>
 
 <details>
@@ -57,7 +57,7 @@ I build applied AI projects in driving simulation, engineering problem solving, 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🚀 Projects</strong></summary>
 
 #### CARLA Autonomous Driving
@@ -65,22 +65,23 @@ I build applied AI projects in driving simulation, engineering problem solving, 
 ![CARLA](https://img.shields.io/badge/CARLA-1D4ED8?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-- Our team combined waypoint control with multi-agent trajectory prediction in the CARLA simulator.
-- I contributed changes to steering and lane-following behavior. [Repository](https://github.com/duytran2525/CARLA-Autonomous-Driving) · [My pull request](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4)
+- The problem: drive a simulated car along a route while anticipating how other road users will move. Our team project combines waypoint control with multi-agent trajectory prediction.
+- My part: in an open pull request, I added waypoint jitter, lane-snap blending, and steering micro-oscillation to make the driving feel more human, with config options to tune them. [Repository](https://github.com/duytran2525/CARLA-Autonomous-Driving) · [My pull request](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4)
 
 #### 8D Problem Solving
 
 ![8D Root Cause Analysis](https://img.shields.io/badge/8D-Root%20Cause%20Analysis-543DE0?style=for-the-badge)
 
-- An AI-assisted workflow for investigating issues, analyzing root causes, and tracking corrective actions with the 8D method.
+- The problem: find why something went wrong, then keep track of the corrective actions that follow.
+- A private project that uses AI to assist with root cause analysis and action tracking in the 8D method.
 
 #### JetBot Project
 
 ![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-- The robot follows a selected person and stops when it cannot verify their identity.
-- I contributed the hardware driver. [Repository](https://github.com/Linh5126/Jetbot-project) · [My pull request](https://github.com/Linh5126/Jetbot-project/pull/1)
+- The problem: follow one selected person with a single camera, even when others cross the frame, and stop when the robot can't verify who it sees. This is our CS532 team project.
+- My part (merged): the driver for the real JetBot, the on-robot HTTP agent it talks to, an on-board Jetson Nano pipeline, a PC simulator, and a sturdier target lock. [Repository](https://github.com/Linh5126/Jetbot-project) · [My pull request](https://github.com/Linh5126/Jetbot-project/pull/1)
 
 #### More Applied AI Projects
 
