@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I'm currently building in three areas: autonomous driving in the CARLA simulator, AI-assisted root cause analysis with the 8D method, and a JetBot robot that follows a selected person. I like problems where software has to turn what it knows into an action someone can check, such as how a car steers, when a robot should stop, or which fix a team should track. My public contributions include steering and lane-following changes for CARLA and the hardware driver for the JetBot.
+I'm a Computer Science student at the University of Information Technology (UIT), VNU-HCM, currently building in three areas: autonomous driving in the CARLA simulator, AI-assisted root cause analysis with the 8D method, and a JetBot robot that follows a selected person. I like problems where software has to turn what it knows into an action someone can check, such as how a car steers, when a robot should stop, or which fix a team should track. My public contributions include steering and lane-following changes for CARLA and the hardware driver for the JetBot.
 
 <details open>
 <summary><h2>📄 Resume</h2></summary>
@@ -20,11 +20,12 @@ I'm currently building in three areas: autonomous driving in the CARLA simulator
 <details>
 <summary><strong>🎓 Academics</strong></summary>
 
-![CS114 Machine Learning](https://img.shields.io/badge/CS114-Machine%20Learning-1877F2?style=for-the-badge)
-![CS532 JetBot Project](https://img.shields.io/badge/CS532-JetBot%20Project-543DE0?style=for-the-badge)
+![UIT, VNU-HCM](https://img.shields.io/badge/UIT-VNU--HCM-1877F2?style=for-the-badge)
+![Computer Science](https://img.shields.io/badge/Major-Computer%20Science-543DE0?style=for-the-badge)
+![GPA 3.22 out of 4.0](https://img.shields.io/badge/GPA-3.22%2F4.0-2EA44F?style=for-the-badge)
 
-- CS114 team project on estimating Vietnamese real estate asking prices.
-- CS532 team project on person-following robotics with NVIDIA JetBot.
+- Computer Science student at the University of Information Technology (UIT), Vietnam National University Ho Chi Minh City.
+- Current GPA: 3.22/4.0.
 
 </details>
 
@@ -80,12 +81,12 @@ I'm currently building in three areas: autonomous driving in the CARLA simulator
 ![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-- The problem: follow one selected person with a single camera, even when others cross the frame, and stop when the robot can't verify who it sees. This is our CS532 team project.
+- The problem: follow one selected person with a single camera, even when others cross the frame, and stop when the robot can't verify who it sees. This is a team project.
 - My part (merged): the driver for the real JetBot, the on-robot HTTP agent it talks to, an on-board Jetson Nano pipeline, a PC simulator, and a sturdier target lock. [Repository](https://github.com/Linh5126/Jetbot-project) · [My pull request](https://github.com/Linh5126/Jetbot-project/pull/1)
 
 #### More Applied AI Projects
 
-- Our CS114 team built a model that estimates real estate asking prices from listing text and property details. [Vietnam Real Estate Pricing](https://github.com/DungNguyen2203/CS114-Nhom-8)
+- Our team built a model that estimates real estate asking prices from listing text and property details. [Vietnam Real Estate Pricing](https://github.com/DungNguyen2203/CS114-Nhom-8)
 - A Streamlit demo for LLM-assisted issue classification with Pydantic validation. [Issue Triage Demo](https://github.com/DungNguyen2203/Demo-Issue-Triage)
 
 </details>
