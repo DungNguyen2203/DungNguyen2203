@@ -126,11 +126,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [microsoft/markitdown #3002](https://github.com/microsoft/markitdown/pull/3002) — Fix RSS item dates attaching to the previous item
-2. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
-3. ✅ Merged · [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — Jetbot real driver
-4. ✅ Merged · [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — fix(audit): close masking leaks, B winner mislabel, conformal and E5/…
-5. 🟢 Open · [duytran2525/CARLA-Autonomous-Driving #4](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4) — Implement humanized driving features
+1. 🟢 Open · [deepset-ai/haystack #14149](https://github.com/deepset-ai/haystack/pull/14149) — fix: preserve ancestor headings in Markdown splits
+2. 🟢 Open · [Aider-AI/aider #6097](https://github.com/Aider-AI/aider/pull/6097) — Clean up interrupted shell subprocesses
+3. 🟢 Open · [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix autofix (re)moving comments
+4. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
+5. 🟢 Open · [microsoft/markitdown #3002](https://github.com/microsoft/markitdown/pull/3002) — Fix RSS item dates attaching to the previous item
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
