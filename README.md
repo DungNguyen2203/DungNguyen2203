@@ -117,20 +117,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-2-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-3-1877F2?style=for-the-badge)
 
-1. [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — Jetbot real driver
-2. [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — fix(audit): close masking leaks, B winner mislabel, conformal and E5/…
+1. [gelenmedya/rustyfiles #1853](https://github.com/gelenmedya/rustyfiles/pull/1853) — Use the file manager's backdrop in HyperSearch
+2. [Linh5126/Jetbot-project #1](https://github.com/Linh5126/Jetbot-project/pull/1) — Jetbot real driver
+3. [DungNguyen2203/CS114-Nhom-8 #1](https://github.com/DungNguyen2203/CS114-Nhom-8/pull/1) — fix(audit): close masking leaks, B winner mislabel, conformal and E5/…
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [deepset-ai/haystack #14149](https://github.com/deepset-ai/haystack/pull/14149) — fix: preserve ancestor headings in Markdown splits
-2. 🟢 Open · [Aider-AI/aider #6097](https://github.com/Aider-AI/aider/pull/6097) — Clean up interrupted shell subprocesses
-3. 🟢 Open · [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix autofix (re)moving comments
-4. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
-5. 🟢 Open · [microsoft/markitdown #3002](https://github.com/microsoft/markitdown/pull/3002) — Fix RSS item dates attaching to the previous item
+1. 🟢 Open · [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
+2. ⚪ Closed · [gelenmedya/rustyfiles #1856](https://github.com/gelenmedya/rustyfiles/pull/1856) — Show the Dock double-click hint on the right island
+3. ✅ Merged · [gelenmedya/rustyfiles #1853](https://github.com/gelenmedya/rustyfiles/pull/1853) — Use the file manager's backdrop in HyperSearch
+4. 🟢 Open · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Refresh stale folder listings in the tree and columns
+5. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
