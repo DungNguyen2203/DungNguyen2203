@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-9-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-10-1877F2?style=for-the-badge)
 
-1. [gelenmedya/rustyfiles #2058](https://github.com/gelenmedya/rustyfiles/pull/2058) — Test the glass permission worker without racing Windows permission reads
-2. [gelenmedya/rustyfiles #2009](https://github.com/gelenmedya/rustyfiles/pull/2009) — Show more lines in tray icon tooltips
-3. [gelenmedya/rustyfiles #1918](https://github.com/gelenmedya/rustyfiles/pull/1918) — Let users choose how many files HyperSearch shows
-4. [gelenmedya/rustyfiles #2008](https://github.com/gelenmedya/rustyfiles/pull/2008) — DirectLook stays maximized when switching files
-5. [gelenmedya/rustyfiles #2001](https://github.com/gelenmedya/rustyfiles/pull/2001) — Open numbered compressed tar downloads as archives
+1. [gelenmedya/rustyfiles #2276](https://github.com/gelenmedya/rustyfiles/pull/2276) — Keep the Dock icon sharp when a larger program frame matches
+2. [gelenmedya/rustyfiles #2058](https://github.com/gelenmedya/rustyfiles/pull/2058) — Test the glass permission worker without racing Windows permission reads
+3. [gelenmedya/rustyfiles #2009](https://github.com/gelenmedya/rustyfiles/pull/2009) — Show more lines in tray icon tooltips
+4. [gelenmedya/rustyfiles #1918](https://github.com/gelenmedya/rustyfiles/pull/1918) — Let users choose how many files HyperSearch shows
+5. [gelenmedya/rustyfiles #2008](https://github.com/gelenmedya/rustyfiles/pull/2008) — DirectLook stays maximized when switching files
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-2. 🟢 Open · [gelenmedya/rustyfiles #2276](https://github.com/gelenmedya/rustyfiles/pull/2276) — Keep the Dock icon sharp when a larger program frame matches
-3. 🟢 Open · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
-4. 🟢 Open · [gelenmedya/rustyfiles #1924](https://github.com/gelenmedya/rustyfiles/pull/1924) — Keep apostrophes inside words in Bulk Rename title case
-5. ✅ Merged · [gelenmedya/rustyfiles #2058](https://github.com/gelenmedya/rustyfiles/pull/2058) — Test the glass permission worker without racing Windows permission reads
+1. ⚪ Closed · [gelenmedya/rustyfiles #1924](https://github.com/gelenmedya/rustyfiles/pull/1924) — Keep apostrophes inside words in Bulk Rename title case
+2. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+3. ✅ Merged · [gelenmedya/rustyfiles #2276](https://github.com/gelenmedya/rustyfiles/pull/2276) — Keep the Dock icon sharp when a larger program frame matches
+4. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
+5. 🟢 Open · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
