@@ -129,11 +129,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-2. ✅ Merged · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
-3. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-4. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
-5. ⚪ Closed · [gelenmedya/rustyfiles #1924](https://github.com/gelenmedya/rustyfiles/pull/1924) — Keep apostrophes inside words in Bulk Rename title case
+1. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+2. 🟢 Open · [metadriverse/metadrive #888](https://github.com/metadriverse/metadrive/pull/888) — Fix navigation info layout in TrajectoryNavigation
+3. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
+4. ✅ Merged · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
+5. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
