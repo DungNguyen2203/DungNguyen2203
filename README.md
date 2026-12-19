@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-12-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-16-1877F2?style=for-the-badge)
 
-1. [metadriverse/metadrive #888](https://github.com/metadriverse/metadrive/pull/888) — Fix navigation info layout in TrajectoryNavigation
-2. [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
-3. [gelenmedya/rustyfiles #2276](https://github.com/gelenmedya/rustyfiles/pull/2276) — Keep the Dock icon sharp when a larger program frame matches
-4. [gelenmedya/rustyfiles #2058](https://github.com/gelenmedya/rustyfiles/pull/2058) — Test the glass permission worker without racing Windows permission reads
-5. [gelenmedya/rustyfiles #2009](https://github.com/gelenmedya/rustyfiles/pull/2009) — Show more lines in tray icon tooltips
+1. [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
+2. [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
+3. [metadriverse/metadrive #973](https://github.com/metadriverse/metadrive/pull/973) — Explain a replay that fails because the kept map differs
+4. [metadriverse/metadrive #974](https://github.com/metadriverse/metadrive/pull/974) — Explain a missing export policy for a respawned agent
+5. [metadriverse/metadrive #888](https://github.com/metadriverse/metadrive/pull/888) — Fix navigation info layout in TrajectoryNavigation
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [metadriverse/metadrive #888](https://github.com/metadriverse/metadrive/pull/888) — Fix navigation info layout in TrajectoryNavigation
-2. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-3. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-4. ✅ Merged · [gelenmedya/rustyfiles #1855](https://github.com/gelenmedya/rustyfiles/pull/1855) — Keep old folder names out of Columns after a refresh
-5. 🟢 Open · [date-fns/date-fns #4546](https://github.com/date-fns/date-fns/pull/4546) — Truncate fractional amounts before adding calendar days
+1. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+2. ✅ Merged · [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
+3. ✅ Merged · [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
+4. ✅ Merged · [metadriverse/metadrive #973](https://github.com/metadriverse/metadrive/pull/973) — Explain a replay that fails because the kept map differs
+5. ✅ Merged · [metadriverse/metadrive #974](https://github.com/metadriverse/metadrive/pull/974) — Explain a missing export policy for a respawned agent
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
