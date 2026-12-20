@@ -129,11 +129,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-2. ✅ Merged · [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
-3. ✅ Merged · [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
-4. ✅ Merged · [metadriverse/metadrive #973](https://github.com/metadriverse/metadrive/pull/973) — Explain a replay that fails because the kept map differs
-5. ✅ Merged · [metadriverse/metadrive #974](https://github.com/metadriverse/metadrive/pull/974) — Explain a missing export policy for a respawned agent
+1. 🟢 Open · [argoverse/av2-api #345](https://github.com/argoverse/av2-api/pull/345) — Support Python 3.13
+2. 🟢 Open · [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
+3. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
+4. 🟢 Open · [invoke-ai/InvokeAI #10636](https://github.com/invoke-ai/InvokeAI/pull/10636) — fix(e2e): accept whole-second create time drift when matching processes
+5. 🟢 Open · [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
