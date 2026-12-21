@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-16-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-19-1877F2?style=for-the-badge)
 
-1. [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
-2. [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
-3. [metadriverse/metadrive #973](https://github.com/metadriverse/metadrive/pull/973) — Explain a replay that fails because the kept map differs
-4. [metadriverse/metadrive #974](https://github.com/metadriverse/metadrive/pull/974) — Explain a missing export policy for a respawned agent
-5. [metadriverse/metadrive #888](https://github.com/metadriverse/metadrive/pull/888) — Fix navigation info layout in TrajectoryNavigation
+1. [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
+2. [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
+3. [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
+4. [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
+5. [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [argoverse/av2-api #345](https://github.com/argoverse/av2-api/pull/345) — Support Python 3.13
-2. 🟢 Open · [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
-3. 🟢 Open · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-4. 🟢 Open · [invoke-ai/InvokeAI #10636](https://github.com/invoke-ai/InvokeAI/pull/10636) — fix(e2e): accept whole-second create time drift when matching processes
-5. 🟢 Open · [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
+1. 🟢 Open · [Farama-Foundation/Shimmy #186](https://github.com/Farama-Foundation/Shimmy/pull/186) — Register the PettingZoo environments for pettingzoo.make
+2. ✅ Merged · [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
+3. ✅ Merged · [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
+4. ✅ Merged · [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
+5. 🟢 Open · [argoverse/av2-api #345](https://github.com/argoverse/av2-api/pull/345) — Support Python 3.13
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
