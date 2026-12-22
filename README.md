@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-19-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-22-1877F2?style=for-the-badge)
 
-1. [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
-2. [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
-3. [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
-4. [metadriverse/metadrive #976](https://github.com/metadriverse/metadrive/pull/976) — Clear the Bullet contact callback when Python exits
-5. [metadriverse/metadrive #975](https://github.com/metadriverse/metadrive/pull/975) — Let only the asset lock holder remove download files
+1. [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
+2. [pyro-ppl/pyro #3543](https://github.com/pyro-ppl/pyro/pull/3543) — Fix &#96;import pyro&#96; with torch 2.16
+3. [carla-simulator/carla #10510](https://github.com/carla-simulator/carla/pull/10510) — Apply run\_carla\_autoware.sh overrides to the files the Autoware image…
+4. [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
+5. [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [Farama-Foundation/Shimmy #186](https://github.com/Farama-Foundation/Shimmy/pull/186) — Register the PettingZoo environments for pettingzoo.make
-2. ✅ Merged · [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
-3. ✅ Merged · [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
-4. ✅ Merged · [serengil/deepface #1807](https://github.com/serengil/deepface/pull/1807) — Preload CUDA libraries before building GPU onnx sessions
-5. 🟢 Open · [argoverse/av2-api #345](https://github.com/argoverse/av2-api/pull/345) — Support Python 3.13
+1. ✅ Merged · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
+2. 🟢 Open · [newton-physics/newton #6201](https://github.com/newton-physics/newton/pull/6201) — Keep the authored zero of USD world joints
+3. 🟢 Open · [Panniantong/Agent-Reach #1151](https://github.com/Panniantong/Agent-Reach/pull/1151) — fix(github): read every comment and say whether a PR was merged
+4. 🟢 Open · [Panniantong/Agent-Reach #1149](https://github.com/Panniantong/Agent-Reach/pull/1149) — fix(youtube): read and subtitle only the linked video
+5. 🟢 Open · [Farama-Foundation/SuperSuit #280](https://github.com/Farama-Foundation/SuperSuit/pull/280) — Give every env copy and every agent modifier its own seed
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
