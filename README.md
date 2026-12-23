@@ -129,11 +129,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-2. 🟢 Open · [newton-physics/newton #6201](https://github.com/newton-physics/newton/pull/6201) — Keep the authored zero of USD world joints
-3. 🟢 Open · [Panniantong/Agent-Reach #1151](https://github.com/Panniantong/Agent-Reach/pull/1151) — fix(github): read every comment and say whether a PR was merged
-4. 🟢 Open · [Panniantong/Agent-Reach #1149](https://github.com/Panniantong/Agent-Reach/pull/1149) — fix(youtube): read and subtitle only the linked video
-5. 🟢 Open · [Farama-Foundation/SuperSuit #280](https://github.com/Farama-Foundation/SuperSuit/pull/280) — Give every env copy and every agent modifier its own seed
+1. 🟢 Open · [NousResearch/hermes-agent #175161](https://github.com/NousResearch/hermes-agent/pull/175161) — Fix corrupt receipt json refusal
+2. 🟢 Open · [invoke-ai/InvokeAI #10663](https://github.com/invoke-ai/InvokeAI/pull/10663) — fix(images): remove a saved image when reading it back fails
+3. 🟢 Open · [ag2ai/ag2 #3922](https://github.com/ag2ai/ag2/pull/3922) — fix(docker): restart the container when exec is cancelled
+4. 🟢 Open · [invoke-ai/InvokeAI #10636](https://github.com/invoke-ai/InvokeAI/pull/10636) — fix(e2e): accept whole-second create time drift when matching processes
+5. 🟢 Open · [langgenius/dify #49120](https://github.com/langgenius/dify/pull/49120) — fix(structured\_output): report unescaped quotes as invalid JSON
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
