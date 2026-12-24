@@ -129,11 +129,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [NousResearch/hermes-agent #175161](https://github.com/NousResearch/hermes-agent/pull/175161) — Fix corrupt receipt json refusal
-2. 🟢 Open · [invoke-ai/InvokeAI #10663](https://github.com/invoke-ai/InvokeAI/pull/10663) — fix(images): remove a saved image when reading it back fails
-3. 🟢 Open · [ag2ai/ag2 #3922](https://github.com/ag2ai/ag2/pull/3922) — fix(docker): restart the container when exec is cancelled
-4. 🟢 Open · [invoke-ai/InvokeAI #10636](https://github.com/invoke-ai/InvokeAI/pull/10636) — fix(e2e): accept whole-second create time drift when matching processes
-5. 🟢 Open · [langgenius/dify #49120](https://github.com/langgenius/dify/pull/49120) — fix(structured\_output): report unescaped quotes as invalid JSON
+1. 🟢 Open · [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
+2. 🟢 Open · [langbot-app/LangBot #3890](https://github.com/langbot-app/LangBot/pull/3890) — fix(workflow): leave memory unchanged when deleting a missing nested key
+3. 🟢 Open · [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
+4. 🟢 Open · [NousResearch/hermes-agent #175257](https://github.com/NousResearch/hermes-agent/pull/175257) — Policy request json refusal
+5. 🟢 Open · [NousResearch/hermes-agent #175278](https://github.com/NousResearch/hermes-agent/pull/175278) — Export delete after verified refusal
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
