@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-22-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-40-1877F2?style=for-the-badge)
 
-1. [gelenmedya/rustyfiles #1854](https://github.com/gelenmedya/rustyfiles/pull/1854) — Show paste progress in the window that started it
-2. [pyro-ppl/pyro #3543](https://github.com/pyro-ppl/pyro/pull/3543) — Fix &#96;import pyro&#96; with torch 2.16
-3. [carla-simulator/carla #10510](https://github.com/carla-simulator/carla/pull/10510) — Apply run\_carla\_autoware.sh overrides to the files the Autoware image…
-4. [Farama-Foundation/ViZDoom #797](https://github.com/Farama-Foundation/ViZDoom/pull/797) — Drop Python 3.10 support
-5. [stylelint/stylelint #9705](https://github.com/stylelint/stylelint/pull/9705) — Fix &#96;declaration-block-no-redundant-longhand-properties&#96; autofix moving or removing comments
+1. [duytran2525/nt548-8d-copilot #5](https://github.com/duytran2525/nt548-8d-copilot/pull/5) — Use the submitted 20-page deck
+2. [duytran2525/nt548-lab02-cicd #4](https://github.com/duytran2525/nt548-lab02-cicd/pull/4) — Name each member's tasks in the report
+3. [duytran2525/nt548-lab01-aws-iac #3](https://github.com/duytran2525/nt548-lab01-aws-iac/pull/3) — Name each member's tasks in the report
+4. [duytran2525/nt548-lab03-monitoring #3](https://github.com/duytran2525/nt548-lab03-monitoring/pull/3) — Name each member's tasks in the report
+5. [duytran2525/nt548-lab02-cicd #3](https://github.com/duytran2525/nt548-lab02-cicd/pull/3) — Record the quality gate results
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
-2. 🟢 Open · [langbot-app/LangBot #3890](https://github.com/langbot-app/LangBot/pull/3890) — fix(workflow): leave memory unchanged when deleting a missing nested key
-3. 🟢 Open · [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
-4. 🟢 Open · [NousResearch/hermes-agent #175257](https://github.com/NousResearch/hermes-agent/pull/175257) — Policy request json refusal
-5. 🟢 Open · [NousResearch/hermes-agent #175278](https://github.com/NousResearch/hermes-agent/pull/175278) — Export delete after verified refusal
+1. ✅ Merged · [duytran2525/nt548-8d-copilot #5](https://github.com/duytran2525/nt548-8d-copilot/pull/5) — Use the submitted 20-page deck
+2. ✅ Merged · [duytran2525/nt548-lab02-cicd #4](https://github.com/duytran2525/nt548-lab02-cicd/pull/4) — Name each member's tasks in the report
+3. ✅ Merged · [duytran2525/nt548-lab01-aws-iac #3](https://github.com/duytran2525/nt548-lab01-aws-iac/pull/3) — Name each member's tasks in the report
+4. ✅ Merged · [duytran2525/nt548-lab03-monitoring #3](https://github.com/duytran2525/nt548-lab03-monitoring/pull/3) — Name each member's tasks in the report
+5. ✅ Merged · [duytran2525/nt548-lab02-cicd #3](https://github.com/duytran2525/nt548-lab02-cicd/pull/3) — Record the quality gate results
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
