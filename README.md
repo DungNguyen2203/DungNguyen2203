@@ -117,23 +117,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### ✅ Merged PRs
 
 <!-- MERGED_PRS:START -->
-![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-42-1877F2?style=for-the-badge)
+![Public merged pull requests](https://img.shields.io/badge/Public%20Merged%20PRs-319-1877F2?style=for-the-badge)
 
-1. [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
-2. [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
-3. [duytran2525/nt548-8d-copilot #5](https://github.com/duytran2525/nt548-8d-copilot/pull/5) — Use the submitted 20-page deck
-4. [duytran2525/nt548-lab02-cicd #4](https://github.com/duytran2525/nt548-lab02-cicd/pull/4) — Name each member's tasks in the report
-5. [duytran2525/nt548-lab01-aws-iac #3](https://github.com/duytran2525/nt548-lab01-aws-iac/pull/3) — Name each member's tasks in the report
+1. [EKKOLearnAI/ekko-studio #4138](https://github.com/EKKOLearnAI/ekko-studio/pull/4138) — perf(bridge): count session messages without loading every row
+2. [Farama-Foundation/PettingZoo #1607](https://github.com/Farama-Foundation/PettingZoo/pull/1607) — Remove the Box/Discrete type warnings for action and state spaces
+3. [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
+4. [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
+5. [duytran2525/nt548-8d-copilot #5](https://github.com/duytran2525/nt548-8d-copilot/pull/5) — Use the submitted 20-page deck
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
-2. ✅ Merged · [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
+1. 🟢 Open · [tmux/tmux #6076](https://github.com/tmux/tmux/pull/6076) — Do not crash in list-keys -N when the prefix or root table has been r…
+2. 🟢 Open · [google/or-tools #5862](https://github.com/google/or-tools/pull/5862) — model\_builder: clear the objective offset when the objective is a sin…
 3. 🟢 Open · [langbot-app/LangBot #3890](https://github.com/langbot-app/LangBot/pull/3890) — fix(workflow): leave memory unchanged when deleting a missing nested key
-4. 🟢 Open · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-5. ✅ Merged · [duytran2525/nt548-8d-copilot #5](https://github.com/duytran2525/nt548-8d-copilot/pull/5) — Use the submitted 20-page deck
+4. ✅ Merged · [EKKOLearnAI/ekko-studio #4138](https://github.com/EKKOLearnAI/ekko-studio/pull/4138) — perf(bridge): count session messages without loading every row
+5. 🟢 Open · [awslabs/gluonts #3399](https://github.com/awslabs/gluonts/pull/3399) — Raise in evaluate\_forecasts when forecasts and test entries differ in…
 <!-- RECENT_PRS:END -->
 
 ## 🎲 Random Joke
