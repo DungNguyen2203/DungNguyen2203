@@ -45,19 +45,19 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 
 #### Languages
 
-![Python](https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-21262D?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 #### Machine Learning and Robotics
 
-![PyTorch](https://img.shields.io/badge/PyTorch-21262D?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![OpenCV](https://img.shields.io/badge/OpenCV-21262D?style=for-the-badge&logo=opencv&logoColor=8A7CFF)
-![TensorRT](https://img.shields.io/badge/TensorRT-21262D?style=for-the-badge&logo=nvidia&logoColor=76B900)
-![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-21262D?style=for-the-badge&logo=nvidia&logoColor=76B900)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
 #### Prototyping
 
-![Streamlit](https://img.shields.io/badge/Streamlit-21262D?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 </details>
 
@@ -66,23 +66,23 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 
 #### CARLA Autonomous Driving
 
-![CARLA](https://img.shields.io/badge/CARLA-21262D?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-21262D?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![CARLA](https://img.shields.io/badge/CARLA-1D4ED8?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 - The problem: drive a simulated car along a route while anticipating how other road users will move. Our team project combines waypoint control with multi-agent trajectory prediction.
 - My part: in an open pull request, I added waypoint jitter, lane-snap blending, and steering micro-oscillation to make the driving feel more human, with config options to tune them. [Repository](https://github.com/duytran2525/CARLA-Autonomous-Driving) · [My pull request](https://github.com/duytran2525/CARLA-Autonomous-Driving/pull/4)
 
 #### 8D Problem Solving
 
-![8D Root Cause Analysis](https://img.shields.io/badge/8D%20Root%20Cause%20Analysis-21262D?style=for-the-badge)
+![8D Root Cause Analysis](https://img.shields.io/badge/8D-Root%20Cause%20Analysis-543DE0?style=for-the-badge)
 
 - The problem: find why something went wrong, then keep track of the corrective actions that follow.
 - A private project that uses AI to assist with root cause analysis and action tracking in the 8D method.
 
 #### JetBot Project
 
-![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-21262D?style=for-the-badge&logo=nvidia&logoColor=76B900)
-![TensorRT](https://img.shields.io/badge/TensorRT-21262D?style=for-the-badge&logo=nvidia&logoColor=76B900)
+![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
 - The problem: follow one selected person with a single camera, even when others cross the frame, and stop when the robot can't verify who it sees. This is a team project.
 - My part (merged): the driver for the real JetBot, the on-robot HTTP agent it talks to, an on-board Jetson Nano pipeline, a PC simulator, and a sturdier target lock. [Repository](https://github.com/Linh5126/Jetbot-project) · [My pull request](https://github.com/Linh5126/Jetbot-project/pull/1)
