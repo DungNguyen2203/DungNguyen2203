@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=408-49" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=458-79" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [langbot-app/LangBot #3890](https://github.com/langbot-app/LangBot/pull/3890) — fix(workflow): leave memory unchanged when deleting a missing nested key
-2. [EKKOLearnAI/ekko-studio #4138](https://github.com/EKKOLearnAI/ekko-studio/pull/4138) — perf(bridge): count session messages without loading every row
-3. [Farama-Foundation/PettingZoo #1607](https://github.com/Farama-Foundation/PettingZoo/pull/1607) — Remove the Box/Discrete type warnings for action and state spaces
-4. [langbot-app/LangBot #3889](https://github.com/langbot-app/LangBot/pull/3889) — fix(plugin): validate directory entry names when inspecting an archive
-5. [langbot-app/LangBot #3891](https://github.com/langbot-app/LangBot/pull/3891) — fix(vector): quote file\_id in the Milvus delete filter
+1. [Unstructured-IO/unstructured #5083](https://github.com/Unstructured-IO/unstructured/pull/5083) — fix(docx): keep a link next to a rendered page break
+2. [Unstructured-IO/unstructured #5078](https://github.com/Unstructured-IO/unstructured/pull/5078) — fix(docx): read the URL of links stored as HYPERLINK fields
+3. [langbot-app/LangBot #4019](https://github.com/langbot-app/LangBot/pull/4019) — fix(workflow): find whole numbers and links without the punctuation around them
+4. [symfony/symfony #70662](https://github.com/symfony/symfony/pull/70662) — \[VarDumper\] Fix dumping intervals shorter than 100 microseconds
+5. [symfony/symfony #70661](https://github.com/symfony/symfony/pull/70661) — \[Console\] Fix missing &#96;0&#96; and empty string default values in the XML descriptor
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [Unstructured-IO/unstructured #5079](https://github.com/Unstructured-IO/unstructured/pull/5079) — fix(docx): leave out table rows deleted with track changes
-2. 🟢 Open · [langbot-app/LangBot #4040](https://github.com/langbot-app/LangBot/pull/4040) — fix(audio): read the MP3 duration from its frames
-3. 🟢 Open · [Unstructured-IO/unstructured #5080](https://github.com/Unstructured-IO/unstructured/pull/5080) — fix: leave pandoc's footnote return links out of RST, Org, RTF and EPUB text
-4. 🟢 Open · [assafelovic/gpt-researcher #2674](https://github.com/assafelovic/gpt-researcher/pull/2674) — fix(cli): accept the simple and casual tones
-5. 🟢 Open · [assafelovic/gpt-researcher #2673](https://github.com/assafelovic/gpt-researcher/pull/2673) — fix(context): match plurals of words ending in -ie, -che, -she, -xe and -ze
+1. 🟢 Open · [Unstructured-IO/unstructured #5089](https://github.com/Unstructured-IO/unstructured/pull/5089) — fix(email): read the headers of an email that starts with a UTF-8 BOM
+2. ✅ Merged · [Unstructured-IO/unstructured #5083](https://github.com/Unstructured-IO/unstructured/pull/5083) — fix(docx): keep a link next to a rendered page break
+3. 🟢 Open · [Unstructured-IO/unstructured #5091](https://github.com/Unstructured-IO/unstructured/pull/5091) — fix(partition): read a document from a URL in the charset the server declares
+4. ✅ Merged · [Unstructured-IO/unstructured #5078](https://github.com/Unstructured-IO/unstructured/pull/5078) — fix(docx): read the URL of links stored as HYPERLINK fields
+5. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [nutonomy/nuscenes-devkit #1216](https://github.com/nutonomy/nuscenes-devkit/issues/1216) — KittiDB.box\_to\_string writes the box height with 2 significant digits instead of 2 decimals
-2. 🟢 Open · [mikel-brostrom/boxmot #2383](https://github.com/mikel-brostrom/boxmot/issues/2383) — GTA: &#96;query\_subtracks&#96; returns segments out of time order
-3. 🟢 Open · [Farama-Foundation/HighwayEnv #915](https://github.com/Farama-Foundation/HighwayEnv/issues/915) — \[Bug\] Kinematics observation contains NaN when an obstacle is in view and &#96;heading&#96; is a feature
-4. 🟢 Open · [facebookresearch/fvcore #168](https://github.com/facebookresearch/fvcore/issues/168) — ScaleTransform with bicubic interpolation wraps around on uint8 images
-5. 🟢 Open · [Zulko/moviepy #2649](https://github.com/Zulko/moviepy/issues/2649) — &#96;Rotate&#96; leaves black pixels along the edges of a masked clip
+1. 🟢 Open · [ansible/awx #16893](https://github.com/ansible/awx/issues/16893) — Twilio notification backend raises "No active exception to re-raise" when a send fails
+2. 🟢 Open · [albumentations-team/AlbumentationsX #1275](https://github.com/albumentations-team/AlbumentationsX/issues/1275) — OpticalDistortion moves and blurs the image by half a pixel, even with almost no distortion
+3. 🟢 Open · [nianticlabs/map-free-reloc #22](https://github.com/nianticlabs/map-free-reloc/issues/22) — Evaluation: a scene without a pose file counts 5 times as many failures
+4. 🟢 Open · [naver/kapture #58](https://github.com/naver/kapture/issues/58) — &#96;export\_gps\_to\_exif&#96; loses the sign of southern and western positions
+5. 🟢 Open · [ai-winter/python_motion_planning #40](https://github.com/ai-winter/python_motion_planning/issues/40) — GBFS orders its open list by g + h, so it does the same as A\*
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
