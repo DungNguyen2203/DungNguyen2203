@@ -132,11 +132,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [langbot-app/LangBot #4040](https://github.com/langbot-app/LangBot/pull/4040) — fix(audio): read the MP3 duration from its frames
-2. 🟢 Open · [Unstructured-IO/unstructured #5080](https://github.com/Unstructured-IO/unstructured/pull/5080) — fix: leave pandoc's footnote return links out of RST, Org, RTF and EPUB text
-3. 🟢 Open · [assafelovic/gpt-researcher #2674](https://github.com/assafelovic/gpt-researcher/pull/2674) — fix(cli): accept the simple and casual tones
-4. 🟢 Open · [assafelovic/gpt-researcher #2673](https://github.com/assafelovic/gpt-researcher/pull/2673) — fix(context): match plurals of words ending in -ie, -che, -she, -xe and -ze
-5. 🟢 Open · [carla-simulator/carla #10525](https://github.com/carla-simulator/carla/pull/10525) — Mirror object repeats across the road in the traffic side converter
+1. 🟢 Open · [Unstructured-IO/unstructured #5079](https://github.com/Unstructured-IO/unstructured/pull/5079) — fix(docx): leave out table rows deleted with track changes
+2. 🟢 Open · [langbot-app/LangBot #4040](https://github.com/langbot-app/LangBot/pull/4040) — fix(audio): read the MP3 duration from its frames
+3. 🟢 Open · [Unstructured-IO/unstructured #5080](https://github.com/Unstructured-IO/unstructured/pull/5080) — fix: leave pandoc's footnote return links out of RST, Org, RTF and EPUB text
+4. 🟢 Open · [assafelovic/gpt-researcher #2674](https://github.com/assafelovic/gpt-researcher/pull/2674) — fix(cli): accept the simple and casual tones
+5. 🟢 Open · [assafelovic/gpt-researcher #2673](https://github.com/assafelovic/gpt-researcher/pull/2673) — fix(context): match plurals of words ending in -ie, -che, -she, -xe and -ze
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
