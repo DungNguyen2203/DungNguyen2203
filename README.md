@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=458-79" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=481-129" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [Unstructured-IO/unstructured #5083](https://github.com/Unstructured-IO/unstructured/pull/5083) — fix(docx): keep a link next to a rendered page break
-2. [Unstructured-IO/unstructured #5078](https://github.com/Unstructured-IO/unstructured/pull/5078) — fix(docx): read the URL of links stored as HYPERLINK fields
-3. [langbot-app/LangBot #4019](https://github.com/langbot-app/LangBot/pull/4019) — fix(workflow): find whole numbers and links without the punctuation around them
-4. [symfony/symfony #70662](https://github.com/symfony/symfony/pull/70662) — \[VarDumper\] Fix dumping intervals shorter than 100 microseconds
-5. [symfony/symfony #70661](https://github.com/symfony/symfony/pull/70661) — \[Console\] Fix missing &#96;0&#96; and empty string default values in the XML descriptor
+1. [symfony/symfony #70816](https://github.com/symfony/symfony/pull/70816) — \[Console\] Fix the indentation of nested nodes in the default and double box tree styles
+2. [symfony/symfony #70815](https://github.com/symfony/symfony/pull/70815) — \[Console\] Fix the default values that end with a backslash in the text descriptor
+3. [symfony/symfony #70814](https://github.com/symfony/symfony/pull/70814) — \[FrameworkBundle\] Fix &#96;debug:container&#96; with iterator arguments that contain other values than references
+4. [symfony/symfony #70813](https://github.com/symfony/symfony/pull/70813) — \[FrameworkBundle\] Escape values in the text output of &#96;debug:router&#96; and &#96;debug:container&#96;
+5. [symfony/symfony #70812](https://github.com/symfony/symfony/pull/70812) — \[String\] Fix the singular of French words ending in "-aux"
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [Unstructured-IO/unstructured #5089](https://github.com/Unstructured-IO/unstructured/pull/5089) — fix(email): read the headers of an email that starts with a UTF-8 BOM
-2. ✅ Merged · [Unstructured-IO/unstructured #5083](https://github.com/Unstructured-IO/unstructured/pull/5083) — fix(docx): keep a link next to a rendered page break
-3. 🟢 Open · [Unstructured-IO/unstructured #5091](https://github.com/Unstructured-IO/unstructured/pull/5091) — fix(partition): read a document from a URL in the charset the server declares
-4. ✅ Merged · [Unstructured-IO/unstructured #5078](https://github.com/Unstructured-IO/unstructured/pull/5078) — fix(docx): read the URL of links stored as HYPERLINK fields
-5. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
+1. ⚪ Closed · [symfony/symfony #70808](https://github.com/symfony/symfony/pull/70808) — \[Translation\] Fix the length and the alignment of messages in &#96;IcuResFileDumper&#96;
+2. 🟢 Open · [Unstructured-IO/unstructured #5091](https://github.com/Unstructured-IO/unstructured/pull/5091) — fix(partition): read a document from a URL in the charset the server declares
+3. 🟢 Open · [Unstructured-IO/unstructured #5079](https://github.com/Unstructured-IO/unstructured/pull/5079) — fix(docx): leave out table rows deleted with track changes
+4. ✅ Merged · [symfony/symfony #70816](https://github.com/symfony/symfony/pull/70816) — \[Console\] Fix the indentation of nested nodes in the default and double box tree styles
+5. 🟢 Open · [Unstructured-IO/unstructured #5080](https://github.com/Unstructured-IO/unstructured/pull/5080) — fix: leave pandoc's footnote return links out of RST, Org, RTF and EPUB text
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [ansible/awx #16893](https://github.com/ansible/awx/issues/16893) — Twilio notification backend raises "No active exception to re-raise" when a send fails
-2. 🟢 Open · [albumentations-team/AlbumentationsX #1275](https://github.com/albumentations-team/AlbumentationsX/issues/1275) — OpticalDistortion moves and blurs the image by half a pixel, even with almost no distortion
-3. 🟢 Open · [nianticlabs/map-free-reloc #22](https://github.com/nianticlabs/map-free-reloc/issues/22) — Evaluation: a scene without a pose file counts 5 times as many failures
-4. 🟢 Open · [naver/kapture #58](https://github.com/naver/kapture/issues/58) — &#96;export\_gps\_to\_exif&#96; loses the sign of southern and western positions
-5. 🟢 Open · [ai-winter/python_motion_planning #40](https://github.com/ai-winter/python_motion_planning/issues/40) — GBFS orders its open list by g + h, so it does the same as A\*
+1. 🟢 Open · [rectorphp/rector #10003](https://github.com/rectorphp/rector/issues/10003) — RemoveUnusedPrivateMethodParameterRector removes a parameter required by an abstract private method of a trait
+2. 🟢 Open · [phpstan/phpstan #16110](https://github.com/phpstan/phpstan/issues/16110) — &#96;intval()&#96; with a base is inferred as if the base was 10 (&#96;intval('ff', 16)&#96; is &#96;0&#96;)
+3. 🟢 Open · [apache/echarts #22115](https://github.com/apache/echarts/issues/22115) — \[Bug\] markPoint of type max/min is drawn off the point on stacked series when the values below have more decimals
+4. 🟢 Open · [jmcnamara/XlsxWriter #1253](https://github.com/jmcnamara/XlsxWriter/issues/1253) — Bug: images with urls that only differ in the "#anchor" all link to the first url
+5. 🟢 Open · [thephpleague/csv #705](https://github.com/thephpleague/csv/issues/705) — SwapDelimiter corrupts fields that contain the multibyte delimiter
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
