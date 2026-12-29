@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=490-140" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=496-147" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [RUCAIBox/RecBole #2259](https://github.com/RUCAIBox/RecBole/pull/2259) — FIX: load datasets correctly with pandas 3
-2. [chinabugotech/hutool #4520](https://github.com/chinabugotech/hutool/pull/4520) — 修复&#96;PunyCode.decode&#96;遇到无效字符时抛出数组越界异常或返回乱码的问题
-3. [Unstructured-IO/unstructured #5091](https://github.com/Unstructured-IO/unstructured/pull/5091) — fix(partition): read a document from a URL in the charset the server declares
-4. [DingWB/PyComplexHeatmap #125](https://github.com/DingWB/PyComplexHeatmap/pull/125) — Fix oncoPrintPlotter and DotClustermapPlotter on pandas 3
-5. [Galaxy-Dawn/claude-scholar #128](https://github.com/Galaxy-Dawn/claude-scholar/pull/128) — fix(installer): keep settings ownership across a reinstall
+1. [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+2. [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
+3. [langbot-app/LangBot #4075](https://github.com/langbot-app/LangBot/pull/4075) — fix(KeywordAlert): alert on a keyword when another one is in cooldown
+4. [langbot-app/LangBot #4071](https://github.com/langbot-app/LangBot/pull/4071) — fix(GroupChatSummary): summarize the whole period asked for in hours
+5. [langbot-app/LangBot #4063](https://github.com/langbot-app/LangBot/pull/4063) — fix(GroupChatSummary): keep auto summaries running once the buffer is full
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [RUCAIBox/RecBole #2259](https://github.com/RUCAIBox/RecBole/pull/2259) — FIX: load datasets correctly with pandas 3
-2. 🟢 Open · [ytdl-org/youtube-dl #33331](https://github.com/ytdl-org/youtube-dl/pull/33331) — \[InfoExtractor\] Unescape &#96;$$&#96; in DASH SegmentTemplate URLs
-3. ✅ Merged · [chinabugotech/hutool #4520](https://github.com/chinabugotech/hutool/pull/4520) — 修复&#96;PunyCode.decode&#96;遇到无效字符时抛出数组越界异常或返回乱码的问题
-4. 🟢 Open · [HMCL-dev/HMCL #7618](https://github.com/HMCL-dev/HMCL/pull/7618) — fix: handle missing instance screenshots directory
-5. ✅ Merged · [Unstructured-IO/unstructured #5091](https://github.com/Unstructured-IO/unstructured/pull/5091) — fix(partition): read a document from a URL in the charset the server declares
+1. 🟢 Open · [maurosoria/dirsearch #1805](https://github.com/maurosoria/dirsearch/pull/1805) — Preserve literal relative paths in Markdown reports
+2. 🟢 Open · [maurosoria/dirsearch #1802](https://github.com/maurosoria/dirsearch/pull/1802) — Save sessions of installed packages in the home directory
+3. 🟢 Open · [assafelovic/gpt-researcher #2704](https://github.com/assafelovic/gpt-researcher/pull/2704) — fix(frontend): preserve scientific notation and zero research costs
+4. ✅ Merged · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+5. ✅ Merged · [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [pymupdf/PyMuPDF #5401](https://github.com/pymupdf/PyMuPDF/issues/5401) — Quad.is\_empty is false for four collinear vertices after a singular transform
-2. 🟢 Open · [pymupdf/PyMuPDF #5400](https://github.com/pymupdf/PyMuPDF/issues/5400) — Rect containment in a convex Quad can return true when a rectangle corner is outside
-3. 🟢 Open · [onnx/onnx #9222](https://github.com/onnx/onnx/issues/9222) — ReferenceEvaluator ScatterElements and ScatterND silently truncate longer string updates
-4. 🟢 Open · [onnx/onnx #9221](https://github.com/onnx/onnx/issues/9221) — ReferenceEvaluator Pad uses numeric zero instead of the empty string when constant\_value is omitted
-5. 🟢 Open · [onnx/onnx #9220](https://github.com/onnx/onnx/issues/9220) — ReferenceEvaluator Where truncates string values from Y when X has a narrower Unicode dtype
+1. 🟢 Open · [assafelovic/gpt-researcher #2703](https://github.com/assafelovic/gpt-researcher/issues/2703) — Research receipt misreads scientific-notation cost and drops accumulated cost on zero-cost steps
+2. 🟢 Open · [maurosoria/dirsearch #1804](https://github.com/maurosoria/dirsearch/issues/1804) — Markdown report changes literal relative paths containing emphasis markers
+3. 🟢 Open · [assafelovic/gpt-researcher #2698](https://github.com/assafelovic/gpt-researcher/issues/2698) — Next.js MCP Settings crashes on backend-supported string arguments
+4. 🟢 Open · [assafelovic/gpt-researcher #2696](https://github.com/assafelovic/gpt-researcher/issues/2696) — Online document loading ignores Content-Disposition filenames from download endpoints
+5. 🟢 Open · [langflow-ai/langflow #17437](https://github.com/langflow-ai/langflow/issues/17437) — LFX environment discovery crosses linked Git worktree boundaries
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
