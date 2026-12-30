@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=496-147" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=499-150" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
-2. [vlang/v #38231](https://github.com/vlang/v/pull/38231) — js: run the tests of a file in a named module
-3. [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-4. [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
-5. [langbot-app/LangBot #4075](https://github.com/langbot-app/LangBot/pull/4075) — fix(KeywordAlert): alert on a keyword when another one is in cooldown
+1. [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
+2. [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
+3. [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
+4. [meow-rs/meow-rs #1295](https://github.com/meow-rs/meow-rs/pull/1295) — fix(proxy): keep the configured name of a type: direct proxy
+5. [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
-2. 🟢 Open · [uutils/coreutils #18050](https://github.com/uutils/coreutils/pull/18050) — dd: report errors from closing the output file
-3. ✅ Merged · [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
-4. ✅ Merged · [vlang/v #38231](https://github.com/vlang/v/pull/38231) — js: run the tests of a file in a named module
-5. 🟢 Open · [tirth8205/code-review-graph #1360](https://github.com/tirth8205/code-review-graph/pull/1360) — fix: a Java call goes to the ancestor whose method takes its arguments
+1. ✅ Merged · [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
+2. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
+3. ✅ Merged · [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
+4. ✅ Merged · [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
+5. 🟢 Open · [invoke-ai/InvokeAI #10663](https://github.com/invoke-ai/InvokeAI/pull/10663) — fix(images): remove a saved image when reading it back fails
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [assafelovic/gpt-researcher #2703](https://github.com/assafelovic/gpt-researcher/issues/2703) — Research receipt misreads scientific-notation cost and drops accumulated cost on zero-cost steps
-2. 🟢 Open · [maurosoria/dirsearch #1804](https://github.com/maurosoria/dirsearch/issues/1804) — Markdown report changes literal relative paths containing emphasis markers
-3. 🟢 Open · [assafelovic/gpt-researcher #2698](https://github.com/assafelovic/gpt-researcher/issues/2698) — Next.js MCP Settings crashes on backend-supported string arguments
-4. 🟢 Open · [assafelovic/gpt-researcher #2696](https://github.com/assafelovic/gpt-researcher/issues/2696) — Online document loading ignores Content-Disposition filenames from download endpoints
-5. 🟢 Open · [langflow-ai/langflow #17437](https://github.com/langflow-ai/langflow/issues/17437) — LFX environment discovery crosses linked Git worktree boundaries
+1. ✅ Completed · [gelenmedya/rustyfiles #7953](https://github.com/gelenmedya/rustyfiles/issues/7953) — Fragmented MP4 shows the length of its first part as the whole video
+2. ✅ Completed · [gelenmedya/rustyfiles #7948](https://github.com/gelenmedya/rustyfiles/issues/7948) — Large old text files lose the first accented letter at the end
+3. ✅ Completed · [gelenmedya/rustyfiles #7945](https://github.com/gelenmedya/rustyfiles/issues/7945) — The calendar shows the first date of a series after it was removed
+4. 🟢 Open · [assafelovic/gpt-researcher #2703](https://github.com/assafelovic/gpt-researcher/issues/2703) — Research receipt misreads scientific-notation cost and drops accumulated cost on zero-cost steps
+5. 🟢 Open · [maurosoria/dirsearch #1804](https://github.com/maurosoria/dirsearch/issues/1804) — Markdown report changes literal relative paths containing emphasis markers
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
