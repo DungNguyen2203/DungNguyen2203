@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-2. [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
-3. [langbot-app/LangBot #4075](https://github.com/langbot-app/LangBot/pull/4075) — fix(KeywordAlert): alert on a keyword when another one is in cooldown
-4. [langbot-app/LangBot #4071](https://github.com/langbot-app/LangBot/pull/4071) — fix(GroupChatSummary): summarize the whole period asked for in hours
-5. [langbot-app/LangBot #4063](https://github.com/langbot-app/LangBot/pull/4063) — fix(GroupChatSummary): keep auto summaries running once the buffer is full
+1. [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
+2. [vlang/v #38231](https://github.com/vlang/v/pull/38231) — js: run the tests of a file in a named module
+3. [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
+4. [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
+5. [langbot-app/LangBot #4075](https://github.com/langbot-app/LangBot/pull/4075) — fix(KeywordAlert): alert on a keyword when another one is in cooldown
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [maurosoria/dirsearch #1805](https://github.com/maurosoria/dirsearch/pull/1805) — Preserve literal relative paths in Markdown reports
-2. 🟢 Open · [maurosoria/dirsearch #1802](https://github.com/maurosoria/dirsearch/pull/1802) — Save sessions of installed packages in the home directory
-3. 🟢 Open · [assafelovic/gpt-researcher #2704](https://github.com/assafelovic/gpt-researcher/pull/2704) — fix(frontend): preserve scientific notation and zero research costs
-4. ✅ Merged · [headroomlabs-ai/headroom #5283](https://github.com/headroomlabs-ai/headroom/pull/5283) — fix(proxy): don't mutate client tools when tool-search deferral moves…
-5. ✅ Merged · [langbot-app/LangBot #4069](https://github.com/langbot-app/LangBot/pull/4069) — fix(QWeather): look up city names that contain spaces
+1. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
+2. 🟢 Open · [uutils/coreutils #18050](https://github.com/uutils/coreutils/pull/18050) — dd: report errors from closing the output file
+3. ✅ Merged · [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
+4. ✅ Merged · [vlang/v #38231](https://github.com/vlang/v/pull/38231) — js: run the tests of a file in a named module
+5. 🟢 Open · [tirth8205/code-review-graph #1360](https://github.com/tirth8205/code-review-graph/pull/1360) — fix: a Java call goes to the ancestor whose method takes its arguments
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
