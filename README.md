@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=499-150" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=503-153" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
-2. [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
-3. [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
-4. [meow-rs/meow-rs #1295](https://github.com/meow-rs/meow-rs/pull/1295) — fix(proxy): keep the configured name of a type: direct proxy
-5. [vlang/v #38232](https://github.com/vlang/v/pull/38232) — yaml: follow every index of a path like &#96;grid\[0\]\[1\]&#96;
+1. [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
+2. [invoke-ai/InvokeAI #10730](https://github.com/invoke-ai/InvokeAI/pull/10730) — fix(nodes): stop the Oklab and Oklch nodes darkening unchanged pixels
+3. [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
+4. [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
+5. [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
-2. 🟢 Open · [Unstructured-IO/unstructured #5090](https://github.com/Unstructured-IO/unstructured/pull/5090) — fix(filetype): recognize a document's content type when it has parameters
-3. ✅ Merged · [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
-4. ✅ Merged · [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
-5. 🟢 Open · [invoke-ai/InvokeAI #10663](https://github.com/invoke-ai/InvokeAI/pull/10663) — fix(images): remove a saved image when reading it back fails
+1. ✅ Merged · [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
+2. ✅ Merged · [invoke-ai/InvokeAI #10730](https://github.com/invoke-ai/InvokeAI/pull/10730) — fix(nodes): stop the Oklab and Oklch nodes darkening unchanged pixels
+3. 🟢 Open · [assafelovic/gpt-researcher #2721](https://github.com/assafelovic/gpt-researcher/pull/2721) — fix(frontend): ignore fenced code when deriving report titles
+4. 🟢 Open · [aureuserp/aureuserp #1990](https://github.com/aureuserp/aureuserp/pull/1990) — fix(recruitments): don't refuse an applicant when the email to notify is missing
+5. 🟢 Open · [aureuserp/aureuserp #1994](https://github.com/aureuserp/aureuserp/pull/1994) — fix(accounts): recompute the payment status from its matching
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. ✅ Completed · [gelenmedya/rustyfiles #7953](https://github.com/gelenmedya/rustyfiles/issues/7953) — Fragmented MP4 shows the length of its first part as the whole video
-2. ✅ Completed · [gelenmedya/rustyfiles #7948](https://github.com/gelenmedya/rustyfiles/issues/7948) — Large old text files lose the first accented letter at the end
-3. ✅ Completed · [gelenmedya/rustyfiles #7945](https://github.com/gelenmedya/rustyfiles/issues/7945) — The calendar shows the first date of a series after it was removed
-4. 🟢 Open · [assafelovic/gpt-researcher #2703](https://github.com/assafelovic/gpt-researcher/issues/2703) — Research receipt misreads scientific-notation cost and drops accumulated cost on zero-cost steps
-5. 🟢 Open · [maurosoria/dirsearch #1804](https://github.com/maurosoria/dirsearch/issues/1804) — Markdown report changes literal relative paths containing emphasis markers
+1. 🟢 Open · [assafelovic/gpt-researcher #2720](https://github.com/assafelovic/gpt-researcher/issues/2720) — Next.js archive and report tab mistake comments in fenced code for the report title
+2. 🟢 Open · [uutils/coreutils #18100](https://github.com/uutils/coreutils/issues/18100) — seq: with -f, the number past LAST that prints as LAST is not printed
+3. 🟢 Open · [uutils/coreutils #18096](https://github.com/uutils/coreutils/issues/18096) — printf, seq: floats outside the long double range are printed instead of overflowing like GNU
+4. ✅ Completed · [gelenmedya/rustyfiles #7953](https://github.com/gelenmedya/rustyfiles/issues/7953) — Fragmented MP4 shows the length of its first part as the whole video
+5. ✅ Completed · [gelenmedya/rustyfiles #7948](https://github.com/gelenmedya/rustyfiles/issues/7948) — Large old text files lose the first accented letter at the end
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
