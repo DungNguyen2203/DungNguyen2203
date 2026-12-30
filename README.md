@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
-2. [invoke-ai/InvokeAI #10730](https://github.com/invoke-ai/InvokeAI/pull/10730) — fix(nodes): stop the Oklab and Oklch nodes darkening unchanged pixels
-3. [gelenmedya/rustyfiles #7954](https://github.com/gelenmedya/rustyfiles/pull/7954) — Fragmented videos show only a known whole-file duration
-4. [gelenmedya/rustyfiles #7946](https://github.com/gelenmedya/rustyfiles/pull/7946) — The calendar leaves out the first date when a series excludes it
-5. [gelenmedya/rustyfiles #7949](https://github.com/gelenmedya/rustyfiles/pull/7949) — Large old text files show their last accented letter
+1. [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
+2. [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
+3. [langbot-app/LangBot #4072](https://github.com/langbot-app/LangBot/pull/4072) — fix(ScheNotify): show the command that deletes a reminder
+4. [david-cortes/contextualbandits #90](https://github.com/david-cortes/contextualbandits/pull/90) — Fix OffsetTree on NumPy 2.4 and later
+5. [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
-2. ✅ Merged · [invoke-ai/InvokeAI #10730](https://github.com/invoke-ai/InvokeAI/pull/10730) — fix(nodes): stop the Oklab and Oklch nodes darkening unchanged pixels
-3. 🟢 Open · [assafelovic/gpt-researcher #2721](https://github.com/assafelovic/gpt-researcher/pull/2721) — fix(frontend): ignore fenced code when deriving report titles
-4. 🟢 Open · [aureuserp/aureuserp #1990](https://github.com/aureuserp/aureuserp/pull/1990) — fix(recruitments): don't refuse an applicant when the email to notify is missing
-5. 🟢 Open · [aureuserp/aureuserp #1994](https://github.com/aureuserp/aureuserp/pull/1994) — fix(accounts): recompute the payment status from its matching
+1. ✅ Merged · [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
+2. ✅ Merged · [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
+3. ✅ Merged · [langbot-app/LangBot #4072](https://github.com/langbot-app/LangBot/pull/4072) — fix(ScheNotify): show the command that deletes a reminder
+4. 🟢 Open · [tirth8205/code-review-graph #1360](https://github.com/tirth8205/code-review-graph/pull/1360) — fix: a Java call goes to the ancestor whose method takes its arguments
+5. ⚪ Closed · [vlang/v #38246](https://github.com/vlang/v/pull/38246) — v pbgen: write one file when -o and -grpc name it differently
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
