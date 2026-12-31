@@ -132,11 +132,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. ✅ Merged · [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
-2. ✅ Merged · [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
-3. ✅ Merged · [langbot-app/LangBot #4072](https://github.com/langbot-app/LangBot/pull/4072) — fix(ScheNotify): show the command that deletes a reminder
-4. 🟢 Open · [tirth8205/code-review-graph #1360](https://github.com/tirth8205/code-review-graph/pull/1360) — fix: a Java call goes to the ancestor whose method takes its arguments
-5. ⚪ Closed · [vlang/v #38246](https://github.com/vlang/v/pull/38246) — v pbgen: write one file when -o and -grpc name it differently
+1. 🟢 Open · [uutils/coreutils #18101](https://github.com/uutils/coreutils/pull/18101) — seq: print the number past LAST when it prints as LAST, like GNU
+2. 🟢 Open · [HMCL-dev/HMCL #7607](https://github.com/HMCL-dev/HMCL/pull/7607) — Hide the addon check and update tasks from the progress dialog
+3. 🟢 Open · [aureuserp/aureuserp #1988](https://github.com/aureuserp/aureuserp/pull/1988) — fix(projects): record the completion date of a milestone completed from its form
+4. 🟢 Open · [beekeeper-studio/beekeeper-studio #5299](https://github.com/beekeeper-studio/beekeeper-studio/pull/5299) — Reload schema validation when refreshed during a load
+5. 🟢 Open · [fishjar/kiss-translator #1631](https://github.com/fishjar/kiss-translator/pull/1631) — fix(translator): recover batch results from malformed JSON
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
