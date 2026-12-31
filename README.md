@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=503-153" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=504-153" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
-2. [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
-3. [langbot-app/LangBot #4072](https://github.com/langbot-app/LangBot/pull/4072) — fix(ScheNotify): show the command that deletes a reminder
-4. [david-cortes/contextualbandits #90](https://github.com/david-cortes/contextualbandits/pull/90) — Fix OffsetTree on NumPy 2.4 and later
-5. [tirth8205/code-review-graph #1366](https://github.com/tirth8205/code-review-graph/pull/1366) — fix(incremental): run the resolvers for files with an uppercase extension
+1. [vlang/v #38245](https://github.com/vlang/v/pull/38245) — transform: box an alias call result as the alias in an interface
+2. [aureuserp/aureuserp #1995](https://github.com/aureuserp/aureuserp/pull/1995) — fix(point-of-sale): credit the invoice when an invoiced order is refunded
+3. [aureuserp/aureuserp #1990](https://github.com/aureuserp/aureuserp/pull/1990) — fix(recruitments): don't refuse an applicant when the email to notify is missing
+4. [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
+5. [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [uutils/coreutils #18101](https://github.com/uutils/coreutils/pull/18101) — seq: print the number past LAST when it prints as LAST, like GNU
-2. 🟢 Open · [HMCL-dev/HMCL #7607](https://github.com/HMCL-dev/HMCL/pull/7607) — Hide the addon check and update tasks from the progress dialog
-3. 🟢 Open · [aureuserp/aureuserp #1988](https://github.com/aureuserp/aureuserp/pull/1988) — fix(projects): record the completion date of a milestone completed from its form
-4. 🟢 Open · [beekeeper-studio/beekeeper-studio #5299](https://github.com/beekeeper-studio/beekeeper-studio/pull/5299) — Reload schema validation when refreshed during a load
-5. 🟢 Open · [fishjar/kiss-translator #1631](https://github.com/fishjar/kiss-translator/pull/1631) — fix(translator): recover batch results from malformed JSON
+1. 🟢 Open · [NousResearch/hermes-agent #180722](https://github.com/NousResearch/hermes-agent/pull/180722) — fix(tts): use the ElevenLabs streaming endpoint for PCM playback
+2. 🟢 Open · [aureuserp/aureuserp #1992](https://github.com/aureuserp/aureuserp/pull/1992) — fix(purchases): keep print and send available on locked orders
+3. ⚪ Closed · [vlang/v #38233](https://github.com/vlang/v/pull/38233) — js: keep the elements of lowered array literals
+4. ✅ Merged · [vlang/v #38245](https://github.com/vlang/v/pull/38245) — transform: box an alias call result as the alias in an interface
+5. ⚪ Closed · [2dust/v2rayNG #6709](https://github.com/2dust/v2rayNG/pull/6709) — Parse Hysteria2 links with multiple ports
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
