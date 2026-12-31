@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=561-182" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=668-259" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [symfony/symfony #71153](https://github.com/symfony/symfony/pull/71153) — \[Validator\] Fix the &#96;Isbn&#96; constraint accepting the barcodes of other products
-2. [symfony/symfony #71163](https://github.com/symfony/symfony/pull/71163) — \[AssetMapper\] Fix handling directories whose name starts like the vendor directory as vendor
-3. [symfony/symfony #71162](https://github.com/symfony/symfony/pull/71162) — \[Translation\] Fix loading the messages that have a context from MO files
-4. [symfony/symfony #71168](https://github.com/symfony/symfony/pull/71168) — \[HttpClient\] Fix the profiler cURL command for HEAD requests
-5. [symfony/symfony #71167](https://github.com/symfony/symfony/pull/71167) — \[HttpClient\] Fix the profiler cURL command for requests with an empty JSON payload
+1. [FreshRSS/FreshRSS #10079](https://github.com/FreshRSS/FreshRSS/pull/10079) — Keep the position 0 of a category when saving its settings
+2. [FreshRSS/FreshRSS #10080](https://github.com/FreshRSS/FreshRSS/pull/10080) — Read the authors of the articles in JSON Feeds
+3. [FreshRSS/FreshRSS #10078](https://github.com/FreshRSS/FreshRSS/pull/10078) — Keep the stored name of the default category when saving its settings
+4. [symfony/symfony #71207](https://github.com/symfony/symfony/pull/71207) — \[ErrorHandler\]\[TwigBridge\]\[VarDumper\]\[WebProfilerBundle\] Fix the paths of files that are next to or directly in the project directory
+5. [symfony/symfony #71210](https://github.com/symfony/symfony/pull/71210) — \[Mailer\]\[Mailchimp\] Fix handling webhook events that have no bounce details, tags or metadata
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [langbot-app/LangBot #4270](https://github.com/langbot-app/LangBot/pull/4270) — fix(slack): split text that is over the 40,000 character limit
-2. 🟢 Open · [symfony/symfony #71191](https://github.com/symfony/symfony/pull/71191) — \[AssetMapper\] Fix finding the uppercase urls and imports of CSS files
-3. 🟢 Open · [symfony/symfony #71190](https://github.com/symfony/symfony/pull/71190) — \[Mime\] Fix keeping the content of scripts when converting HTML to text
-4. 🟢 Open · [symfony/symfony #71189](https://github.com/symfony/symfony/pull/71189) — \[Mime\] Fix converting the emails that have attachments only in &#96;MessageConverter&#96;
-5. 🟢 Open · [symfony/symfony #71188](https://github.com/symfony/symfony/pull/71188) — \[AssetMapper\] Fix finding the assets of a path whose namespace ends with a slash
+1. 🟢 Open · [Unstructured-IO/unstructured #5159](https://github.com/Unstructured-IO/unstructured/pull/5159) — fix(md): read a backslash at the end of a line as a line break
+2. 🟢 Open · [gelenmedya/rustyfiles #8742](https://github.com/gelenmedya/rustyfiles/pull/8742) — Short words in a table with long ones stay whole in a PDF
+3. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10294](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10294) — fix: &#96;ClassyAnalyzer&#96; - do not take properties and constants before &#96;::&#96; for classes
+4. 🟢 Open · [gelenmedya/rustyfiles #8741](https://github.com/gelenmedya/rustyfiles/pull/8741) — Numbered lists in table cells keep their numbers when converted
+5. 🟢 Open · [gelenmedya/rustyfiles #8740](https://github.com/gelenmedya/rustyfiles/pull/8740) — Linux: copying to an SMB share connected through GVfs no longer fails
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. ✅ Completed · [gelenmedya/rustyfiles #8594](https://github.com/gelenmedya/rustyfiles/issues/8594) — Some Word files are refused as "not a Word document" when converted
-2. ✅ Completed · [gelenmedya/rustyfiles #8593](https://github.com/gelenmedya/rustyfiles/issues/8593) — Words in Word's Strong or Emphasis style are plain after converting
-3. ✅ Completed · [gelenmedya/rustyfiles #8592](https://github.com/gelenmedya/rustyfiles/issues/8592) — A line that is all bold turns plain when an ODT file is converted
-4. ✅ Completed · [gelenmedya/rustyfiles #8591](https://github.com/gelenmedya/rustyfiles/issues/8591) — Web addresses break when a text file is converted to Markdown
-5. ✅ Completed · [gelenmedya/rustyfiles #8588](https://github.com/gelenmedya/rustyfiles/issues/8588) — Linux: the shelf takes only one of README and readme
+1. 🟢 Open · [gelenmedya/rustyfiles #8737](https://github.com/gelenmedya/rustyfiles/issues/8737) — Numbered lists in table cells lose their numbers when converted
+2. 🟢 Open · [gelenmedya/rustyfiles #8736](https://github.com/gelenmedya/rustyfiles/issues/8736) — A long word in a table cuts the words of every column in a converted PDF
+3. 🟢 Open · [gelenmedya/rustyfiles #8735](https://github.com/gelenmedya/rustyfiles/issues/8735) — Linux: files cannot be copied to an SMB share opened through GVfs
+4. 🟢 Open · [gelenmedya/rustyfiles #8734](https://github.com/gelenmedya/rustyfiles/issues/8734) — Linux: a portrait phone photo lies on its side after converting it
+5. 🟢 Open · [gelenmedya/rustyfiles #8733](https://github.com/gelenmedya/rustyfiles/issues/8733) — Linux: network places do not open when the desktop is not in English
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
