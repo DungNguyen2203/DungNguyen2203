@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=504-153" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=561-182" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [vlang/v #38245](https://github.com/vlang/v/pull/38245) — transform: box an alias call result as the alias in an interface
-2. [aureuserp/aureuserp #1995](https://github.com/aureuserp/aureuserp/pull/1995) — fix(point-of-sale): credit the invoice when an invoiced order is refunded
-3. [aureuserp/aureuserp #1990](https://github.com/aureuserp/aureuserp/pull/1990) — fix(recruitments): don't refuse an applicant when the email to notify is missing
-4. [langbot-app/LangBot #4060](https://github.com/langbot-app/LangBot/pull/4060) — fix(sdk): run subcommands by their aliases
-5. [langbot-app/LangBot #4061](https://github.com/langbot-app/LangBot/pull/4061) — fix(sdk): return every reply of a wildcard subcommand
+1. [symfony/symfony #71153](https://github.com/symfony/symfony/pull/71153) — \[Validator\] Fix the &#96;Isbn&#96; constraint accepting the barcodes of other products
+2. [symfony/symfony #71163](https://github.com/symfony/symfony/pull/71163) — \[AssetMapper\] Fix handling directories whose name starts like the vendor directory as vendor
+3. [symfony/symfony #71162](https://github.com/symfony/symfony/pull/71162) — \[Translation\] Fix loading the messages that have a context from MO files
+4. [symfony/symfony #71168](https://github.com/symfony/symfony/pull/71168) — \[HttpClient\] Fix the profiler cURL command for HEAD requests
+5. [symfony/symfony #71167](https://github.com/symfony/symfony/pull/71167) — \[HttpClient\] Fix the profiler cURL command for requests with an empty JSON payload
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [NousResearch/hermes-agent #180722](https://github.com/NousResearch/hermes-agent/pull/180722) — fix(tts): use the ElevenLabs streaming endpoint for PCM playback
-2. 🟢 Open · [aureuserp/aureuserp #1992](https://github.com/aureuserp/aureuserp/pull/1992) — fix(purchases): keep print and send available on locked orders
-3. ⚪ Closed · [vlang/v #38233](https://github.com/vlang/v/pull/38233) — js: keep the elements of lowered array literals
-4. ✅ Merged · [vlang/v #38245](https://github.com/vlang/v/pull/38245) — transform: box an alias call result as the alias in an interface
-5. ⚪ Closed · [2dust/v2rayNG #6709](https://github.com/2dust/v2rayNG/pull/6709) — Parse Hysteria2 links with multiple ports
+1. 🟢 Open · [langbot-app/LangBot #4270](https://github.com/langbot-app/LangBot/pull/4270) — fix(slack): split text that is over the 40,000 character limit
+2. 🟢 Open · [symfony/symfony #71191](https://github.com/symfony/symfony/pull/71191) — \[AssetMapper\] Fix finding the uppercase urls and imports of CSS files
+3. 🟢 Open · [symfony/symfony #71190](https://github.com/symfony/symfony/pull/71190) — \[Mime\] Fix keeping the content of scripts when converting HTML to text
+4. 🟢 Open · [symfony/symfony #71189](https://github.com/symfony/symfony/pull/71189) — \[Mime\] Fix converting the emails that have attachments only in &#96;MessageConverter&#96;
+5. 🟢 Open · [symfony/symfony #71188](https://github.com/symfony/symfony/pull/71188) — \[AssetMapper\] Fix finding the assets of a path whose namespace ends with a slash
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [assafelovic/gpt-researcher #2720](https://github.com/assafelovic/gpt-researcher/issues/2720) — Next.js archive and report tab mistake comments in fenced code for the report title
-2. 🟢 Open · [uutils/coreutils #18100](https://github.com/uutils/coreutils/issues/18100) — seq: with -f, the number past LAST that prints as LAST is not printed
-3. 🟢 Open · [uutils/coreutils #18096](https://github.com/uutils/coreutils/issues/18096) — printf, seq: floats outside the long double range are printed instead of overflowing like GNU
-4. ✅ Completed · [gelenmedya/rustyfiles #7953](https://github.com/gelenmedya/rustyfiles/issues/7953) — Fragmented MP4 shows the length of its first part as the whole video
-5. ✅ Completed · [gelenmedya/rustyfiles #7948](https://github.com/gelenmedya/rustyfiles/issues/7948) — Large old text files lose the first accented letter at the end
+1. ✅ Completed · [gelenmedya/rustyfiles #8594](https://github.com/gelenmedya/rustyfiles/issues/8594) — Some Word files are refused as "not a Word document" when converted
+2. ✅ Completed · [gelenmedya/rustyfiles #8593](https://github.com/gelenmedya/rustyfiles/issues/8593) — Words in Word's Strong or Emphasis style are plain after converting
+3. ✅ Completed · [gelenmedya/rustyfiles #8592](https://github.com/gelenmedya/rustyfiles/issues/8592) — A line that is all bold turns plain when an ODT file is converted
+4. ✅ Completed · [gelenmedya/rustyfiles #8591](https://github.com/gelenmedya/rustyfiles/issues/8591) — Web addresses break when a text file is converted to Markdown
+5. ✅ Completed · [gelenmedya/rustyfiles #8588](https://github.com/gelenmedya/rustyfiles/issues/8588) — Linux: the shelf takes only one of README and readme
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
