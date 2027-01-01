@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=723-320" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=725-322" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
-2. [jeessy2/ddns-go #1817](https://github.com/jeessy2/ddns-go/pull/1817) — fix(cloudns): create missing records and update the record of the root domain
-3. [jeessy2/ddns-go #1816](https://github.com/jeessy2/ddns-go/pull/1816) — fix(tencentcloud, dnspod, trafficroute): don't add a record when listing the records failed
-4. [fishjar/kiss-translator #1631](https://github.com/fishjar/kiss-translator/pull/1631) — fix(translator): recover batch results from malformed JSON
-5. [filamentphp/filament #21644](https://github.com/filamentphp/filament/pull/21644) — fix: do not validate the minimum file size when &#96;minSize()&#96; returns &#96;null&#96;
+1. [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
+2. [PHPOffice/PhpSpreadsheet #5371](https://github.com/PHPOffice/PhpSpreadsheet/pull/5371) — Xlsx Writer: write AVERAGEIFS without the \_xlfn. prefix
+3. [nsqio/nsq #1576](https://github.com/nsqio/nsq/pull/1576) — nsq\_to\_http: send a Host given with --header
+4. [FreshRSS/FreshRSS #10081](https://github.com/FreshRSS/FreshRSS/pull/10081) — Keep the line breaks of plain-text articles in JSON Feeds
+5. [Y2Z/monolith #628](https://github.com/Y2Z/monolith/pull/628) — Keep public and system identifiers of DOCTYPE
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [Unstructured-IO/unstructured #5157](https://github.com/Unstructured-IO/unstructured/pull/5157) — fix(md): keep the nesting of lists that are indented by two or three spaces
-2. 🟢 Open · [yiisoft/yii2 #21286](https://github.com/yiisoft/yii2/pull/21286) — Fix #21285: Support one-pass haystacks in ArrayHelper::isSubset()
-3. 🟢 Open · [FreshRSS/FreshRSS #10081](https://github.com/FreshRSS/FreshRSS/pull/10081) — Keep the line breaks of plain-text articles in JSON Feeds
-4. 🟢 Open · [gofiber/fiber #5344](https://github.com/gofiber/fiber/pull/5344) — 🐛 bug: send the files of a client Config next to its form fields
-5. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10294](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10294) — fix: &#96;ClassyAnalyzer&#96; - do not take properties and constants before &#96;::&#96; for classes
+1. 🟢 Open · [langbot-app/LangBot #4289](https://github.com/langbot-app/LangBot/pull/4289) — fix(wecom): split long replies between lines instead of inside words and links
+2. 🟢 Open · [langbot-app/LangBot #4284](https://github.com/langbot-app/LangBot/pull/4284) — fix(officialaccount): split replies over the 2,048 byte limit
+3. ✅ Merged · [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
+4. ✅ Merged · [PHPOffice/PhpSpreadsheet #5371](https://github.com/PHPOffice/PhpSpreadsheet/pull/5371) — Xlsx Writer: write AVERAGEIFS without the \_xlfn. prefix
+5. 🟢 Open · [Y2Z/monolith #632](https://github.com/Y2Z/monolith/pull/632) — Skip invalid META charset labels when looking for the document encoding
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [google/langextract #754](https://github.com/google/langextract/issues/754) — Bug: Gemini batch polling treats a paused job as successfully completed
-2. 🟢 Open · [kepano/defuddle #675](https://github.com/kepano/defuddle/issues/675) — CLI frontmatter exceeds the 300-word description limit with non-breaking spaces
-3. 🟢 Open · [composer/composer #13510](https://github.com/composer/composer/issues/13510) — JsonManipulator::insertListItem() reports success without inserting past the end of a list
-4. 🟢 Open · [microsoft/graphrag #2690](https://github.com/microsoft/graphrag/issues/2690) — \[Bug\]: CSVTable silently swaps values when appending a row with reordered keys
-5. 🟢 Open · [yiisoft/yii2 #21285](https://github.com/yiisoft/yii2/issues/21285) — ArrayHelper::isSubset() rewinds a non-rewindable iterator
+1. 🟢 Open · [Y2Z/monolith #633](https://github.com/Y2Z/monolith/issues/633) — An empty or unknown META charset hides a later valid encoding
+2. 🟢 Open · [Y2Z/monolith #631](https://github.com/Y2Z/monolith/issues/631) — An empty or unknown META charset hides a later valid encoding
+3. 🟢 Open · [google/langextract #754](https://github.com/google/langextract/issues/754) — Bug: Gemini batch polling treats a paused job as successfully completed
+4. 🟢 Open · [kepano/defuddle #675](https://github.com/kepano/defuddle/issues/675) — CLI frontmatter exceeds the 300-word description limit with non-breaking spaces
+5. 🟢 Open · [composer/composer #13510](https://github.com/composer/composer/issues/13510) — JsonManipulator::insertListItem() reports success without inserting past the end of a list
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
