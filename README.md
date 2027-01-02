@@ -99,7 +99,7 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 <summary><h2>📊 Stats</h2></summary>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=725-322" alt="GitHub contribution stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=DungNguyen2203&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;v=726-323" alt="GitHub contribution stats">
   <br>
   <img src="https://streak-stats.demolab.com/?user=DungNguyen2203&amp;theme=tokyonight" alt="GitHub contribution streak">
   <br>
@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
-2. [nsqio/nsq #1575](https://github.com/nsqio/nsq/pull/1575) — nsqadmin: show topics and channels that no nsqd has
-3. [Y2Z/monolith #632](https://github.com/Y2Z/monolith/pull/632) — Skip invalid META charset labels when looking for the document encoding
-4. [Unstructured-IO/unstructured #5151](https://github.com/Unstructured-IO/unstructured/pull/5151) — fix(md): recognize numbered lists written with parentheses
-5. [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
+1. [Unstructured-IO/unstructured #5158](https://github.com/Unstructured-IO/unstructured/pull/5158) — fix(md): read &#96;\~\~strikethrough\~\~&#96; instead of keeping the tildes in the text
+2. [grpc-ecosystem/grpc-gateway #7975](https://github.com/grpc-ecosystem/grpc-gateway/pull/7975) — fix(openapiv2): use the default of enum fields for query parameters
+3. [grpc-ecosystem/grpc-gateway #7973](https://github.com/grpc-ecosystem/grpc-gateway/pull/7973) — fix(openapiv2): keep operation IDs unique when merging packages
+4. [zeromicro/go-zero #6112](https://github.com/zeromicro/go-zero/pull/6112) — fix(iox): strip CRLF line endings from TextLineScanner
+5. [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [uutils/coreutils #18133](https://github.com/uutils/coreutils/pull/18133) — tac: report a write error when stdout is closed
-2. ✅ Merged · [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
-3. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10294](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10294) — fix: &#96;ClassyAnalyzer&#96; - do not take properties and constants before &#96;::&#96; for classes
-4. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10295](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10295) — fix: &#96;SingleImportPerStatementFixer&#96; - do not put comments inside of names
-5. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10296](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10296) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - fix every type in &#96;catch&#96;
+1. 🟢 Open · [sudiptacmd/homedroid #442](https://github.com/sudiptacmd/homedroid/pull/442) — Escape the closing brace of the IMAP literal regex for Android ICU
+2. 🟢 Open · [zeromicro/go-zero #6118](https://github.com/zeromicro/go-zero/pull/6118) — fix(iox): respect LimitTeeReader's byte limit after a write error
+3. ✅ Merged · [Unstructured-IO/unstructured #5158](https://github.com/Unstructured-IO/unstructured/pull/5158) — fix(md): read &#96;\~\~strikethrough\~\~&#96; instead of keeping the tildes in the text
+4. 🟢 Open · [uutils/coreutils #18130](https://github.com/uutils/coreutils/pull/18130) — realpath, readlink: fail on ".." after a regular file
+5. 🟢 Open · [Unstructured-IO/unstructured #5157](https://github.com/Unstructured-IO/unstructured/pull/5157) — fix(md): keep the nesting of lists that are indented by two or three spaces
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,11 +144,11 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. ✅ Completed · [Y2Z/monolith #633](https://github.com/Y2Z/monolith/issues/633) — An empty or unknown META charset hides a later valid encoding
-2. ✅ Completed · [Y2Z/monolith #631](https://github.com/Y2Z/monolith/issues/631) — An empty or unknown META charset hides a later valid encoding
-3. 🟢 Open · [google/langextract #754](https://github.com/google/langextract/issues/754) — Bug: Gemini batch polling treats a paused job as successfully completed
-4. 🟢 Open · [kepano/defuddle #675](https://github.com/kepano/defuddle/issues/675) — CLI frontmatter exceeds the 300-word description limit with non-breaking spaces
-5. 🟢 Open · [composer/composer #13510](https://github.com/composer/composer/issues/13510) — JsonManipulator::insertListItem() reports success without inserting past the end of a list
+1. 🟢 Open · [zeromicro/go-zero #6117](https://github.com/zeromicro/go-zero/issues/6117) — core/iox: LimitTeeReader can copy more than its limit after a write error
+2. ✅ Completed · [Y2Z/monolith #633](https://github.com/Y2Z/monolith/issues/633) — An empty or unknown META charset hides a later valid encoding
+3. ✅ Completed · [Y2Z/monolith #631](https://github.com/Y2Z/monolith/issues/631) — An empty or unknown META charset hides a later valid encoding
+4. 🟢 Open · [google/langextract #754](https://github.com/google/langextract/issues/754) — Bug: Gemini batch polling treats a paused job as successfully completed
+5. 🟢 Open · [kepano/defuddle #675](https://github.com/kepano/defuddle/issues/675) — CLI frontmatter exceeds the 300-word description limit with non-breaking spaces
 <!-- REPORTED_ISSUES:END -->
 
 ## 🎲 Random Joke
