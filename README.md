@@ -122,21 +122,21 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Public merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ADungNguyen2203&style=for-the-badge&label=Public%20Merged%20PRs&color=1877F2)](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3ADungNguyen2203&type=pullrequests&s=updated&o=desc)
 
 <!-- MERGED_PRS:START -->
-1. [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
-2. [PHPOffice/PhpSpreadsheet #5371](https://github.com/PHPOffice/PhpSpreadsheet/pull/5371) — Xlsx Writer: write AVERAGEIFS without the \_xlfn. prefix
-3. [nsqio/nsq #1576](https://github.com/nsqio/nsq/pull/1576) — nsq\_to\_http: send a Host given with --header
-4. [FreshRSS/FreshRSS #10081](https://github.com/FreshRSS/FreshRSS/pull/10081) — Keep the line breaks of plain-text articles in JSON Feeds
-5. [Y2Z/monolith #628](https://github.com/Y2Z/monolith/pull/628) — Keep public and system identifiers of DOCTYPE
+1. [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
+2. [nsqio/nsq #1575](https://github.com/nsqio/nsq/pull/1575) — nsqadmin: show topics and channels that no nsqd has
+3. [Y2Z/monolith #632](https://github.com/Y2Z/monolith/pull/632) — Skip invalid META charset labels when looking for the document encoding
+4. [Unstructured-IO/unstructured #5151](https://github.com/Unstructured-IO/unstructured/pull/5151) — fix(md): recognize numbered lists written with parentheses
+5. [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
 <!-- MERGED_PRS:END -->
 
 ### 🗓️ Recent Activity
 
 <!-- RECENT_PRS:START -->
-1. 🟢 Open · [langbot-app/LangBot #4289](https://github.com/langbot-app/LangBot/pull/4289) — fix(wecom): split long replies between lines instead of inside words and links
-2. 🟢 Open · [langbot-app/LangBot #4284](https://github.com/langbot-app/LangBot/pull/4284) — fix(officialaccount): split replies over the 2,048 byte limit
-3. ✅ Merged · [langbot-app/LangBot #4285](https://github.com/langbot-app/LangBot/pull/4285) — fix(workflow): read HTTP answers with a byte order mark or that are not UTF-8
-4. ✅ Merged · [PHPOffice/PhpSpreadsheet #5371](https://github.com/PHPOffice/PhpSpreadsheet/pull/5371) — Xlsx Writer: write AVERAGEIFS without the \_xlfn. prefix
-5. 🟢 Open · [Y2Z/monolith #632](https://github.com/Y2Z/monolith/pull/632) — Skip invalid META charset labels when looking for the document encoding
+1. 🟢 Open · [uutils/coreutils #18133](https://github.com/uutils/coreutils/pull/18133) — tac: report a write error when stdout is closed
+2. ✅ Merged · [PHP-CS-Fixer/PHP-CS-Fixer #10293](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10293) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - do not change constants before &#96;::&#96;
+3. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10294](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10294) — fix: &#96;ClassyAnalyzer&#96; - do not take properties and constants before &#96;::&#96; for classes
+4. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10295](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10295) — fix: &#96;SingleImportPerStatementFixer&#96; - do not put comments inside of names
+5. 🟢 Open · [PHP-CS-Fixer/PHP-CS-Fixer #10296](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10296) — fix: &#96;FullyQualifiedStrictTypesFixer&#96; - fix every type in &#96;catch&#96;
 <!-- RECENT_PRS:END -->
 
 ### 🐛 Reported Issues
@@ -144,8 +144,8 @@ I'm a Computer Science student at the University of Information Technology (UIT)
 [![Issues reported to open-source repositories](https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Apublic%20author%3ADungNguyen2203%20-user%3ADungNguyen2203&style=for-the-badge&label=Reported%20Issues&color=1877F2)](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3ADungNguyen2203+-user%3ADungNguyen2203&type=issues&s=created&o=desc)
 
 <!-- REPORTED_ISSUES:START -->
-1. 🟢 Open · [Y2Z/monolith #633](https://github.com/Y2Z/monolith/issues/633) — An empty or unknown META charset hides a later valid encoding
-2. 🟢 Open · [Y2Z/monolith #631](https://github.com/Y2Z/monolith/issues/631) — An empty or unknown META charset hides a later valid encoding
+1. ✅ Completed · [Y2Z/monolith #633](https://github.com/Y2Z/monolith/issues/633) — An empty or unknown META charset hides a later valid encoding
+2. ✅ Completed · [Y2Z/monolith #631](https://github.com/Y2Z/monolith/issues/631) — An empty or unknown META charset hides a later valid encoding
 3. 🟢 Open · [google/langextract #754](https://github.com/google/langextract/issues/754) — Bug: Gemini batch polling treats a paused job as successfully completed
 4. 🟢 Open · [kepano/defuddle #675](https://github.com/kepano/defuddle/issues/675) — CLI frontmatter exceeds the 300-word description limit with non-breaking spaces
 5. 🟢 Open · [composer/composer #13510](https://github.com/composer/composer/issues/13510) — JsonManipulator::insertListItem() reports success without inserting past the end of a list
